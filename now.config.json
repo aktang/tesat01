@@ -1,0 +1,6 @@
+{
+  "scope": "x_snc_testat001",
+  "scopeId": "15c8a97b2bd4831015bef2bebe91bf0d",
+  "name": "testat001",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}
